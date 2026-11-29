@@ -1,0 +1,162 @@
+[
+  {
+    "train_number": "12951",
+    "train_name": "Mumbai Rajdhani Express",
+    "from_station": "Mumbai Central",
+    "to_station": "New Delhi",
+    "fare_inr": 2890,
+    "delay_mins": 24
+  },
+  {
+    "train_number": "12952",
+    "train_name": "New Delhi Rajdhani Express",
+    "from_station": "New Delhi",
+    "to_station": "Mumbai Central",
+    "fare_inr": 2890,
+    "delay_mins": 10
+  },
+  {
+    "train_number": "12002",
+    "train_name": "Bhopal Shatabdi Express",
+    "from_station": "New Delhi",
+    "to_station": "Rani Kamlapati",
+    "fare_inr": 1680,
+    "delay_mins": 8
+  },
+  {
+    "train_number": "12001",
+    "train_name": "Bhopal Shatabdi Express",
+    "from_station": "Rani Kamlapati",
+    "to_station": "New Delhi",
+    "fare_inr": 1680,
+    "delay_mins": 21
+  },
+  {
+    "train_number": "12301",
+    "train_name": "Howrah Rajdhani Express",
+    "from_station": "Howrah Junction",
+    "to_station": "New Delhi",
+    "fare_inr": 2775,
+    "delay_mins": 42
+  },
+  {
+    "train_number": "12302",
+    "train_name": "Howrah Rajdhani Express",
+    "from_station": "New Delhi",
+    "to_station": "Howrah Junction",
+    "fare_inr": 2775,
+    "delay_mins": 15
+  },
+  {
+    "train_number": "12627",
+    "train_name": "Karnataka Express",
+    "from_station": "KSR Bengaluru",
+    "to_station": "New Delhi",
+    "fare_inr": 3020,
+    "delay_mins": 37
+  },
+  {
+    "train_number": "12628",
+    "train_name": "Karnataka Express",
+    "from_station": "New Delhi",
+    "to_station": "KSR Bengaluru",
+    "fare_inr": 3020,
+    "delay_mins": 8
+  },
+  {
+    "train_number": "12622",
+    "train_name": "Tamil Nadu Express",
+    "from_station": "New Delhi",
+    "to_station": "MGR Chennai Central",
+    "fare_inr": 2910,
+    "delay_mins": 18
+  },
+  {
+    "train_number": "12621",
+    "train_name": "Tamil Nadu Express",
+    "from_station": "MGR Chennai Central",
+    "to_station": "New Delhi",
+    "fare_inr": 2910,
+    "delay_mins": 55
+  },
+  {
+    "train_number": "12839",
+    "train_name": "Chennai Mail",
+    "from_station": "MGR Chennai Central",
+    "to_station": "Howrah Junction",
+    "fare_inr": 2475,
+    "delay_mins": 32
+  },
+  {
+    "train_number": "12840",
+    "train_name": "Chennai Mail",
+    "from_station": "Howrah Junction",
+    "to_station": "MGR Chennai Central",
+    "fare_inr": 2475,
+    "delay_mins": 14
+  },
+  {
+    "train_number": "12903",
+    "train_name": "Golden Temple Mail",
+    "from_station": "Mumbai Central",
+    "to_station": "Amritsar Junction",
+    "fare_inr": 2120,
+    "delay_mins": 29
+  },
+  {
+    "train_number": "12904",
+    "train_name": "Golden Temple Mail",
+    "from_station": "Amritsar Junction",
+    "to_station": "Mumbai Central",
+    "fare_inr": 2120,
+    "delay_mins": 11
+  },
+  {
+    "train_number": "12723",
+    "train_name": "Telangana Express",
+    "from_station": "Hyderabad Deccan",
+    "to_station": "New Delhi",
+    "fare_inr": 2360,
+    "delay_mins": 12
+  },
+  {
+    "train_number": "12724",
+    "train_name": "Telangana Express",
+    "from_station": "New Delhi",
+    "to_station": "Hyderabad Deccan",
+    "fare_inr": 2360,
+    "delay_mins": 67
+  },
+  {
+    "train_number": "12295",
+    "train_name": "Sanghamitra Express",
+    "from_station": "KSR Bengaluru",
+    "to_station": "Danapur",
+    "fare_inr": 2640,
+    "delay_mins": 19
+  },
+  {
+    "train_number": "12296",
+    "train_name": "Sanghamitra Express",
+    "from_station": "Danapur",
+    "to_station": "KSR Bengaluru",
+    "fare_inr": 2640,
+    "delay_mins": 27
+  },
+  {
+    "train_number": "12615",
+    "train_name": "Grand Trunk Express",
+    "from_station": "MGR Chennai Central",
+    "to_station": "New Delhi",
+    "fare_inr": 2815,
+    "delay_mins": 5
+  },
+  {
+    "train_number": "12616",
+    "train_name": "Grand Trunk Express",
+    "from_station": "New Delhi",
+    "to_station": "MGR Chennai Central",
+    "fare_inr": 2815,
+    "delay_mins": 44
+  }
+]

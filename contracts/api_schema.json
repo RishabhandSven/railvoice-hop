@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Railvoice Route Planning API",
+  "description": "Schemas for POST /api/plan. Fare and delay values in the starter dataset are illustrative.",
+  "type": "object",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/planRequest"
+    },
+    {
+      "$ref": "#/$defs/planResponse"
+    }
+  ],
+  "$defs": {
+    "planRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["origin", "destination"],
+      "properties": {
+        "origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "destination": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "enum": ["en-IN", "hi-IN"],
+          "default": "en-IN"
+        }
+      }
+    },
+    "train": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "train_number",
+        "train_name",
+        "from_station",
+        "to_station",
+        "fare_inr",
+        "delay_mins"
+      ],
+      "properties": {
+        "train_number": {
+          "type": "string"
+        },
+        "train_name": {
+          "type": "string"
+        },
+        "from_station": {
+          "type": "string"
+        },
+        "to_station": {
+          "type": "string"
+        },
+        "fare_inr": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "delay_mins": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "twoLegHop": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "via_station",
+        "first_leg",
+        "second_leg",
+        "total_fare_inr",
+        "total_delay_mins"
+      ],
+      "properties": {
+        "via_station": {
+          "type": "string",
+          "minLength": 1
+        },
+        "first_leg": {
+          "$ref": "#/$defs/train"
+        },
+        "second_leg": {
+          "$ref": "#/$defs/train"
+        },
+        "total_fare_inr": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_delay_mins": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "summaryFlashcard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "headline",
+        "message",
+        "total_options",
+        "cheapest_fare_inr"
+      ],
+      "properties": {
+        "headline": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "total_options": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cheapest_fare_inr": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        }
+      }
+    },
+    "planResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request",
+        "direct_trains",
+        "two_leg_hops",
+        "summary_flashcard"
+      ],
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/planRequest"
+        },
+        "direct_trains": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/train"
+          }
+        },
+        "two_leg_hops": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/twoLegHop"
+          }
+        },
+        "summary_flashcard": {
+          "$ref": "#/$defs/summaryFlashcard"
+        }
+      }
+    }
+  }
+}
